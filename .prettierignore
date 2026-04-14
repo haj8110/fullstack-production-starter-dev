@@ -1,0 +1,8 @@
+**/dist/**
+**/build/**
+**/.turbo/**
+**/node_modules/**
+**/.cache/**
+**/.vite/**
+**/coverage/**
+
